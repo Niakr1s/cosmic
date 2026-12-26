@@ -124,6 +124,7 @@
             "org.kde.kmines",
             "org.kde.kmahjongg",
             "org.kde.kpat",
+            "exe",
         ]),
     ),
     (
@@ -149,6 +150,8 @@
             "nvidia-settings",
             "bssh",
             "bvnc",
+            "vkcube",
+            "vkcubepp",
         ]),
     ),
 ]
